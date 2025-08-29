@@ -10,7 +10,7 @@ const persistOptions = {
   key: "cart",
   storage
 }
-const persistedCart = persistReducer(_, cartReducer)
+const persistedCart = persistReducer(_ , cartReducer)
 
 export const makeStore = () => {
   return configureStore({
